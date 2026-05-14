@@ -1,0 +1,43 @@
+/* ABOUT CARDS */
+
+.about-card {
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.about-card:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow: 0 20px 40px rgba(0, 200, 83, 0.12) !important;
+
+  border: 1px solid #00c853 !important;
+}
+
+/* TARGET CUSTOMER ICONS */
+
+.customer-icon {
+  transition: transform 0.4s ease;
+}
+
+.customer-card:hover .customer-icon {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.process-circle {
+
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  background: #00c853;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+  font-weight: bold;
+}
